@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,13 +37,14 @@ const faqs = [
     <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
     <h1 class="hero-title mt-6">ActiveCampaign vs Justuno: sending or onsite capture?</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">These products address different parts of recovery. Decide whether the missing capability is a sender workflow or a better handoff from onsite capture.</p>
-    <TldrBox picks={[{ label: "Evaluate", tool: a.name, reason: "Shopify cart-triggered email automation" },{ label: "Context", tool: b.name, reason: "Onsite signup and handoff to a connected platform" }]} />
+    <TldrBox picks={[{ label: "Evaluate", tool: a.name, reason: "Shopify cart-triggered email automation" },{ label: "Context", tool: b.name, reason: "Onsite signup and handoff to a connected platform" },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy as the email destination for the product interest captured by an onsite form."}]} />
     <div class="mt-12 card overflow-x-auto"><table class="data-table"><thead><tr><th>Decision</th><th>{a.name}</th><th>{b.name}</th></tr></thead><tbody>
       <tr><td>Responsibility</td><td>Shopify cart-triggered email automation</td><td>Onsite signup and handoff to a connected platform</td></tr>
       <tr><td>Evidence to inspect</td><td>Deep Data event and automated email content</td><td>Captured fields, destination list and permission mapping</td></tr>
       <tr><td>Combined setup</td><td>Own send eligibility and exits</td><td>Own form targeting and successful delivery of signup data</td></tr>
     </tbody></table></div>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/activecampaign-vs-justuno" />
       <h2>Choose the missing responsibility</h2>
       <p>ActiveCampaign documents Shopify abandoned-cart email automation through its integration. Justuno’s ActiveCampaign integration documentation describes syncing new signups to a selected list; that page is explicitly labelled legacy. Confirm the setup for your current Justuno version. A successful signup sync does not establish cart tracking, purchase suppression or permission for every sending channel.</p>
       <h2>ActiveCampaign: validate the Shopify trigger</h2>

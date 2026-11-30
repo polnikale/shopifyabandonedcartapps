@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Compare capture-only integration with a complete recovery sender change.</p>
-<TldrBox picks={[{label: 'Keep or improve', tool: a.name, reason: 'Price the required repair in the existing recovery workflow.'}, {label: 'Evaluate', tool: b.name, reason: "Choose display-only capture or validate Privy sending."}]} />
+<TldrBox picks={[{label: 'Keep or improve', tool: a.name, reason: 'Price the required repair in the existing recovery workflow.'}, {label: 'Evaluate', tool: b.name, reason: "Choose display-only capture or validate Privy sending."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy for sending after capture when the missed opportunity is useful email after the shopper becomes identifiable."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/klaviyo-vs-privy" />
 <h2>Decide whether to replace sending or improve capture</h2>
 <p>A merchant using Klaviyo need not move recovery email to use Privy. Evaluate three concrete arrangements: Klaviyo forms and sending, Privy displays feeding Klaviyo, or Privy displays and sending together. The middle option addresses a capture problem while retaining existing flows. The last option needs proof that the required recovery branches and reporting survive the move. List growth alone does not demonstrate that a different sender recovers more orders.</p>
 <h2>The capture handoff has a defined scope</h2>

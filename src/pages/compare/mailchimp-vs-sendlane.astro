@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Keep an established audience or rebuild recovery around Shopify events: account continuity is the decision.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Retain an established audience and validate its store-connected flows."}, {"label": "Evaluate", "tool": "Sendlane", "reason": "Rebuild cart and checkout automation with explicit event precedence."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Retain an established audience and validate its store-connected flows."}, {"label": "Evaluate", "tool": "Sendlane", "reason": "Rebuild cart and checkout automation with explicit event precedence."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Compare Sequenzy for rebuilding useful campaign assets into Shopify-triggered customer email."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/mailchimp-vs-sendlane" />
 
 <h2>Start with the account you would have to unwind</h2>
 <p>Choose Mailchimp when retaining your established audience, templates and campaign operations matters more than changing the automation model. Evaluate Sendlane when the team is prepared to rebuild recovery around separate Shopify cart and checkout events. Neither choice earns a recovery winner without store-level evidence. An account migration is a change to subscription records and live flows, not just a template export.</p>

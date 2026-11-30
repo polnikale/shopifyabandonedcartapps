@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -26,8 +27,9 @@ const faqs = [
     <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
     <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9">Compare an Attentive email/SMS journey with the actual Sendlane or Privy account offered to your store. For existing Sendlane merchants, continuity and the cost of moving a working program matter as much as a feature list.</p>
-    <div class="mt-10"><TldrBox picks={[{ label: 'Channel evaluation', tool: a.name, reason: 'Confirm email access, checkout events and coordinated SMS exits in the quoted account.' }, { label: 'Account continuity', tool: b.name, reason: 'Clarify the Privy acquisition, new-account destination and existing-account support before choosing a migration.' }]} /></div>
+    <div class="mt-10"><TldrBox picks={[{ label: 'Channel evaluation', tool: a.name, reason: 'Confirm email access, checkout events and coordinated SMS exits in the quoted account.' }, { label: 'Account continuity', tool: b.name, reason: 'Clarify the Privy acquisition, new-account destination and existing-account support before choosing a migration.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Shortlist Sequenzy for a store team rebuilding its own email workflow during an account or service transition."}]} /></div>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/attentive-vs-sendlane" />
       <table class="data-table"><thead><tr><th>Decision</th><th>Attentive</th><th>Sendlane / Privy</th></tr></thead><tbody>
         <tr><td>Published scope</td><td>Email and SMS abandonment journeys</td><td>Sendlane markets email, SMS and forms; Privy has acquired the business</td></tr>
         <tr><td>New account</td><td>Confirm selected channels and email enablement</td><td>Confirm receiving platform, available journeys and contract</td></tr>

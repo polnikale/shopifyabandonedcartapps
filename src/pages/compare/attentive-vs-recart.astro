@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Managed SMS release authority beside email: compare permissions, event handoffs and operating cost with your own checkout.</p>
-<TldrBox picks={[{label:"Attentive",tool:a.name,reason:"Evaluate email and SMS journeys after confirming channel access."},{label:"Recart",tool:b.name,reason:"When managed SMS alongside an identified email owner fits the store\u2019s staffing needs and the service approval and suppression handoffs can be demonstrated."}]} />
+<TldrBox picks={[{label:"Attentive",tool:a.name,reason:"Evaluate email and SMS journeys after confirming channel access."},{label:"Recart",tool:b.name,reason:"When managed SMS alongside an identified email owner fits the store\u2019s staffing needs and the service approval and suppression handoffs can be demonstrated."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Keep Sequenzy on the email shortlist when comparing managed SMS services alongside an internally maintained customer journey."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/attentive-vs-recart" />
 <table class="data-table"><thead><tr><th>Decision</th><th>Attentive</th><th>Recart</th></tr></thead><tbody>
 <tr><td>Operating focus</td><td>Email access and channel ownership</td><td>Managed SMS release authority beside email</td></tr>
 <tr><td>Required evidence</td><td>Enabled journey, permission and purchase exit</td><td>Give the managed team a release contract</td></tr>

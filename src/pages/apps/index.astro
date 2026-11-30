@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -15,6 +16,7 @@ const destinations = (slug: string) => slug === 'sequenzy' ? '/compare/sequenzy-
     <h1 class="hero-title">Shopify cart recovery app directory</h1>
     <p class="mt-6 max-w-3xl text-xl text-slate-700">Choose the event and the sender before choosing the app. These 21 entries preserve current and historical product identities; directory order is not a ranking. Start with the workflow distinctions below, then use each candidate’s question to prepare a focused demonstration.</p>
     <article class="prose-shopify card mt-10 max-w-4xl p-8">
+<SequenzyRecoveryFit route="apps/index" />
       <h2>Cart activity and checkout abandonment need different entry rules</h2>
       <p>Shopify distinguishes a cart reminder for someone who has not started checkout from an abandoned checkout automation. Its current documentation places marketing automations in Shopify Messaging, the product relevant to the historical Shopify Email entry below. The abandoned checkout automation defaults to email marketing subscribers. Start here when Shopify should own the reminder; document recipient eligibility and pause the overlapping sender before switching. See <a class="link" href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create">Shopify’s automation definitions</a> and <a class="link" href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/migrate-abandoned-checkout">checkout automation migration</a>.</p>
       <h2>Klaviyo: choose the event before building the flow</h2>

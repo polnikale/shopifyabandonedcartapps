@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -34,12 +35,9 @@ const faqs = [
 <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
 <section class="py-16"><div class="container"><h1 class="hero-title">{title}</h1><p class="mt-7 text-xl">{desc}</p>
 
-<TldrBox picks={[
-{label:'Current candidate',tool:'Omnisend',reason:'Evaluate a rebuild using cart and checkout as distinct stages.'},
-{label:'Historical service',tool:'Yotpo Email & SMS',reason:'Retired service; use retained records to plan replacement.'},
-{label:'Launch gate',tool:'One recovery owner',reason:'Inspect eligibility and queued messages before enabling the replacement.'}
-]} />
+<TldrBox picks={[{label:'Current candidate',tool:'Omnisend',reason:'Evaluate a rebuild using cart and checkout as distinct stages.'}, {label:'Historical service',tool:'Yotpo Email & SMS',reason:'Retired service; use retained records to plan replacement.'}, {"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy to reconstruct current email journeys after retirement of Yotpo messaging."}, {label:'Launch gate',tool:'One recovery owner',reason:'Inspect eligibility and queued messages before enabling the replacement.'}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/omnisend-vs-yotpo-email-sms" />
 <h2>Why this is a migration decision</h2>
 <p>Yotpo’s <a href="https://www.yotpo.com/blog/email-sms-migration-partners/">September 2025 announcement</a> scheduled Email and SMS deprecation for December 31, 2025 and named Omnisend and Attentive as migration partners. Its <a href="https://email-and-sms.yotpo.com/">current SMS notice</a> says dashboard access and background services are decommissioned. Checked November 25, 2026. This retirement does not establish the status or capabilities of Yotpo’s separate reviews and loyalty products.</p>
 <table class="data-table"><thead><tr><th>Decision</th><th>Omnisend candidate</th><th>Historical Yotpo Email &amp; SMS</th></tr></thead><tbody>

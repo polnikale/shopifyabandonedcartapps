@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Find the native recovery gap before paying to rebuild it.</p>
-<TldrBox picks={[{"label": "Start with", "tool": "Shopify", "reason": "Check the existing automation and its delivery history."}, {"label": "Evaluate", "tool": "Klaviyo", "reason": "Prove the event or branching requirement that native recovery cannot meet."}]} />
+<TldrBox picks={[{"label": "Start with", "tool": "Shopify", "reason": "Check the existing automation and its delivery history."}, {"label": "Evaluate", "tool": "Klaviyo", "reason": "Prove the event or branching requirement that native recovery cannot meet."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Keep Sequenzy third when a demonstrated native-workflow gap calls for more connected customer and product email."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/klaviyo-vs-shopify-email" />
 
 <h2>Start with a missing behavior, not a product ranking</h2>
 <p>For a merchant whose main requirement is an email back to an unfinished checkout, inspect the Shopify automation first. A move to Klaviyo should solve a specific problem: an earlier cart-stage audience, a segment-specific path, or recovery coordinated with an existing Klaviyo lifecycle program. Write down the failed case and the staff time it consumes. A different dashboard is not evidence of additional recovered orders.</p>

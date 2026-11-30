@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -13,6 +14,7 @@ const desc = "The practical job is to keep cart recovery, promotional campaigns 
     <a href="/use-cases" class="link text-sm font-bold">← All use cases</a>
     <h1 class="hero-title mt-5 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">{desc}</p>
+<SequenzyRecoveryFit route="use-cases/black-friday" />
     <div class="prose-shopify mt-12">
       <h2>Build one offer calendar</h2>
       <p>Record sale start and end with timezone, eligible products, markets, exclusions and who may extend the promotion. Assign one owner to resolve conflicts between campaign codes and recovery incentives. If a shopper already qualifies for the public sale, do not present that same price as a private recovery reward.</p>

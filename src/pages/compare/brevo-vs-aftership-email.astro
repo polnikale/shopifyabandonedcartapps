@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Account import and checkout queue ownership.</p>
-<TldrBox picks={[{label:'Evaluate Brevo',tool:a.name,reason:'Confirm the Shopify account, import permissions and downstream queue.'},{label:'Evaluate AfterShip Email',tool:b.name,reason:'Account import and checkout queue ownership.'}]} />
+<TldrBox picks={[{label:'Evaluate Brevo',tool:a.name,reason:'Confirm the Shopify account, import permissions and downstream queue.'},{label:'Evaluate AfterShip Email',tool:b.name,reason:'Account import and checkout queue ownership.'},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Assess Sequenzy for Shopify marketing email when shipment notifications must remain distinct from recovery."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/brevo-vs-aftership-email" />
 <table class="data-table"><thead><tr><th>Decision</th><th>Brevo</th><th>AfterShip Email</th></tr></thead><tbody>
 <tr><td>Primary check</td><td>Linked Shopify account and subscription-status reconciliation</td><td>Account import and checkout queue ownership</td></tr>
 <tr><td>Budget</td><td>Quote PushOwl account scope and channel usage</td><td>Quote the required product, plan and operating support</td></tr>

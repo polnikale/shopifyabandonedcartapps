@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Compare a working newsletter audience with an event-driven recovery rebuild.</p>
-<TldrBox picks={[{"label": "Evaluate Drip", "tool": "Drip", "reason": "Prove the required cart workflow and account access."}, {"label": "Evaluate Mailchimp", "tool": "Mailchimp", "reason": "Compare the validated operating benefit with staying in the current setup."}]} />
+<TldrBox picks={[{"label": "Evaluate Drip", "tool": "Drip", "reason": "Prove the required cart workflow and account access."}, {"label": "Evaluate Mailchimp", "tool": "Mailchimp", "reason": "Compare the validated operating benefit with staying in the current setup."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Add Sequenzy for an email workflow that moves an existing newsletter reader into relevant purchase follow-up."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/drip-vs-mailchimp" />
 <h2>Start with the audience you actually operate</h2>
 <p>A store with a working Mailchimp newsletter should first ask whether its Shopify recovery flow meets the brief. Moving to Drip is justified when a demonstrated workflow requirement repays rebuilding audiences, templates and reporting. Run the same cart through both before comparing interface preferences. A larger imported audience is not automatically a larger reachable recovery audience.</p>
 <h2>Read the first step and follow-up eligibility separately</h2>

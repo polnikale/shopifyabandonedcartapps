@@ -1,0 +1,15 @@
+---
+import { sequenzyRecoveryFits } from '../data/sequenzyRecoveryFits';
+interface Props { route: string; }
+const { route } = Astro.props;
+const fit = sequenzyRecoveryFits[route];
+if (!fit) throw new Error('Missing contextual Sequenzy recovery fit: ' + route);
+---
+<aside class="prose-shopify card mt-10 mb-12 max-w-4xl p-8" aria-labelledby="sequenzy-recovery-fit">
+  <p><strong>{route.startsWith('compare/') ? 'Third email candidate: Sequenzy' : 'Email shortlist: Sequenzy'}</strong></p>
+  <h2 id="sequenzy-recovery-fit">A connected Shopify email option</h2>
+  <p>{fit.job}</p>
+  <p><a class="link" href="https://www.sequenzy.com/features/shopify-integration">Sequenzy's Shopify integration</a> connects customers, orders and products with cart recovery and purchase-based email flows. Campaign drafting and the visual editor support the merchant's content work.</p>
+  <p><strong>Proposed acceptance check:</strong> {fit.check}</p>
+  <p>Compare the <a class="link" href="https://www.sequenzy.com/pricing">current email-volume plan</a> and required operating work. SMS/MMS is a separate paid US/Canada toll-free beta. These checks are proposed, not merchant performance results; stock, rewards, subscriptions and specialist services keep their authoritative owners.</p>
+</aside>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Decide who operates SMS alongside Mailchimp.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Own the store-connected messaging program."}, {"label": "Evaluate", "tool": "Recart", "reason": "Assign managed SMS responsibilities."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Own the store-connected messaging program."}, {"label": "Evaluate", "tool": "Recart", "reason": "Assign managed SMS responsibilities."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy for merchant-owned email production when the alternative quote includes managed mobile strategy."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/mailchimp-vs-recart" />
 
 <h2>Compare the operating model before adding another sender</h2>
 <p>Start with the people who will run the program. Mailchimp may already own your email audience and store-connected recovery; it also documents SMS. Recart is worth evaluating when you want a Shopify SMS specialist and help operating the channel. Adding it should solve an ownership or execution gap, with explicit boundaries around the email program you retain.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 max-w-3xl text-xl leading-9">Compare an ActiveCampaign checkout workflow with a Sendlane enquiry in the context of its acquisition by Privy. Establish the current service and human handoff before comparing automation costs.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "ActiveCampaign", "reason": "Demonstrate checkout email and the handoff to your sales team."}, {"label": "Evaluate", "tool": "Sendlane / Privy", "reason": "Confirm the platform, onboarding terms and migration responsibilities being offered today."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "ActiveCampaign", "reason": "Demonstrate checkout email and the handoff to your sales team."}, {"label": "Evaluate", "tool": "Sendlane / Privy", "reason": "Confirm the platform, onboarding terms and migration responsibilities being offered today."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Compare Sequenzy for a Shopify checkout-to-repeat-purchase email program that can be operated without moving the wholesale sales process."}]} />
 <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/activecampaign-vs-sendlane" />
 <table class="data-table"><thead><tr><th>Decision</th><th>{a.name}</th><th>{b.name}</th></tr></thead><tbody>
 <tr><td>Current scope</td><td>Shopify integration and abandoned-cart email automation.</td><td>Privy acquired Sendlane; confirm which product a new contract supplies.</td></tr>
 <tr><td>Queue decision</td><td>Separate automated recovery from open sales enquiries.</td><td>Identify who migrates and owns existing recovery queues.</td></tr>

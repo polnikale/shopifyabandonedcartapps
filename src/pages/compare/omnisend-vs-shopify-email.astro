@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Inspect the native Flow recovery run before deciding which behavior Omnisend must replace.</p>
-<TldrBox picks={[{"label": "Inspect first", "tool": "Shopify", "reason": "Use the configured workflow and run details to diagnose native recovery."}, {"label": "Evaluate replacement", "tool": "Omnisend", "reason": "Prove the required recovery behavior and explicitly retire the overlapping native sender."}]} />
+<TldrBox picks={[{"label": "Inspect first", "tool": "Shopify", "reason": "Use the configured workflow and run details to diagnose native recovery."}, {"label": "Evaluate replacement", "tool": "Omnisend", "reason": "Prove the required recovery behavior and explicitly retire the overlapping native sender."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy third when the native workflow cannot demonstrate a required customer or product branch."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/omnisend-vs-shopify-email" />
 
 <h2>Replace a workflow only after locating the failure</h2>
 <p>A checkout email that did not arrive can mean no qualifying checkout, an ineligible customer, a purchase during the delay or a delivery problem. Changing apps without identifying that cause may reproduce the same gap. Shopify’s native recovery deserves a workflow-level comparison: write down the intended audience, wait, exclusions, return link and responsible operator, then compare Omnisend against that exact contract.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = description(site, 'use-cases/segmentation');
     <h1 class="hero-title mt-5">Design actionable Shopify customer segments</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">A segment is an operational decision about who receives a particular message, supported by a reproducible membership rule.</p>
     <article class="prose-shopify card mt-12 max-w-4xl p-8">
+<SequenzyRecoveryFit route="use-cases/segmentation" />
       <h2>Write the rule before the name</h2>
       <p>Specify the action, source fields, observation window and refresh requirement. Distinguish unknown data from a confirmed negative: no recorded order may reflect a profile merge problem. Keep a versioned definition so a later analyst can explain why someone qualified at send time.</p>
       <h2>Define priority and exit behavior</h2>

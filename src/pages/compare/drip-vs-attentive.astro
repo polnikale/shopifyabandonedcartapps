@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Choose who owns the customer’s next reminder before choosing a channel mix. This comparison focuses on an existing Drip email program considering Attentive, or a move to one combined recovery journey.</p>
-<TldrBox picks={[{"label": "Evaluate Drip", "tool": "Drip", "reason": "Keep the existing email workflow if its cart events and eligible SMS path meet the brief."}, {"label": "Evaluate Attentive", "tool": "Attentive", "reason": "Consider combined journeys after confirming email access and the migration scope."}]} />
+<TldrBox picks={[{"label": "Evaluate Drip", "tool": "Drip", "reason": "Keep the existing email workflow if its cart events and eligible SMS path meet the brief."}, {"label": "Evaluate Attentive", "tool": "Attentive", "reason": "Consider combined journeys after confirming email access and the migration scope."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy for the owned email journey before deciding whether an additional channel or managed handoff earns its place."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/drip-vs-attentive" />
 
 <table class="data-table"><thead><tr><th>Decision</th><th>Drip</th><th>Attentive</th></tr></thead><tbody>
 <tr><td>Channel scope</td><td>Email plus account-conditional SMS activation</td><td>Triggered email access must be confirmed</td></tr>

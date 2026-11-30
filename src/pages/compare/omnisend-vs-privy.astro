@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Decide whether to keep Privy for capture and hand recovery to Omnisend, or consolidate after proving the handoff.</p>
-<TldrBox picks={[{"label": "Retain capture", "tool": "Privy", "reason": "Keep an effective form experience while validating its signup handoff."}, {"label": "Evaluate recovery", "tool": "Omnisend", "reason": "Use store events for recovery after validating identity and channel eligibility."}]} />
+<TldrBox picks={[{"label": "Retain capture", "tool": "Privy", "reason": "Keep an effective form experience while validating its signup handoff."}, {"label": "Evaluate recovery", "tool": "Omnisend", "reason": "Use store events for recovery after validating identity and channel eligibility."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Consider Sequenzy as the sending candidate when an effective form is retained and recovery email is being replaced."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/omnisend-vs-privy" />
 
 <h2>A form replacement and a sender replacement are different decisions</h2>
 <p>If Privy already captures useful subscribers, changing recovery does not require replacing the form on the same day. Compare two operating designs: retain Privy capture with Omnisend sending, or move capture and recovery together after reproducing the existing offer experience. The first preserves a known acquisition path but adds a data boundary; the second removes that boundary but requires form and welcome validation. Choose using eligible signups reaching the intended message, not a universal winner or an app rating.</p>

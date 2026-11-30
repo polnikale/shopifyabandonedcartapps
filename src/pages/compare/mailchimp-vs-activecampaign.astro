@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Choose between a campaign-led recovery workflow and an accountable sales handoff.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Keep newsletters and store-connected recovery in an existing audience."}, {"label": "Evaluate", "tool": "ActiveCampaign", "reason": "Validate a recovery workflow that needs explicit sales ownership."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Keep newsletters and store-connected recovery in an existing audience."}, {"label": "Evaluate", "tool": "ActiveCampaign", "reason": "Validate a recovery workflow that needs explicit sales ownership."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy when a completed order should transition from recovery to customer education without transferring sales-pipeline ownership."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/mailchimp-vs-activecampaign" />
 
 <h2>Decide who acts after the reminder</h2>
 <p>A newsletter team already using Mailchimp can evaluate store-connected recovery without first moving the audience. ActiveCampaign deserves a separate evaluation when abandonment leads to a real sales process: a wholesale quotation, a product consultation or a negotiated order. The deciding artifact is an assigned follow-up with a closure rule. If nobody owns that work, a CRM record adds administration rather than assistance.</p>

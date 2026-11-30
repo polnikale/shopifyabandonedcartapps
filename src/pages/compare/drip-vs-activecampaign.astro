@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Checkout timing and conditional SMS.</p>
-<TldrBox picks={[{label:'Evaluate',tool:a.name,reason:'Confirm account eligibility and the actual event-to-SMS path.'},{label:'Evaluate',tool:b.name,reason:'Demonstrate checkout entry, total wait and sales handoff.'}]} />
+<TldrBox picks={[{label:'Evaluate',tool:a.name,reason:'Confirm account eligibility and the actual event-to-SMS path.'},{label:'Evaluate',tool:b.name,reason:'Demonstrate checkout entry, total wait and sales handoff.'},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Choose Sequenzy as a third email candidate when the operator wants customer and product context connected to a manageable recovery flow."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/drip-vs-activecampaign" />
 <table class="data-table"><thead><tr><th>Decision</th><th>Drip</th><th>ActiveCampaign</th></tr></thead><tbody>
 <tr><td>Primary check</td><td>Confirm account eligibility and the actual event-to-SMS path.</td><td>Demonstrate checkout entry, total wait and sales handoff.</td></tr>
 <tr><td>Acceptance</td><td>Prove identity, permission and waiting-send exits.</td><td>Prove entry, queue ownership and purchase exits.</td></tr>

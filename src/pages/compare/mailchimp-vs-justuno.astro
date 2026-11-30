@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Capture the shopper, then prove the Mailchimp handoff.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Own the store-connected messaging program."}, {"label": "Evaluate", "tool": "Justuno", "reason": "Validate capture handoff."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Own the store-connected messaging program."}, {"label": "Evaluate", "tool": "Justuno", "reason": "Validate capture handoff."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy for the email journey downstream of an onsite product-interest or signup form."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/mailchimp-vs-justuno" />
 
 <h2>Choose the missing stage, not a replacement by default</h2>
 <p>Keep Mailchimp as the messaging owner when your store-connected recovery works but too few visitors become identifiable subscribers. Evaluate Justuno for that capture problem. If contacts already arrive correctly and recovery fails later, changing the popup will not repair a broken checkout trigger or a poor recovery message. The two products can occupy different stages of the same workflow.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -13,6 +14,7 @@ const desc = "Separate message eligibility, transport acceptance and inbox place
     <a href="/use-cases" class="link text-sm font-bold">← All use cases</a>
     <h1 class="hero-title mt-5 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">{desc}</p>
+<SequenzyRecoveryFit route="use-cases/deliverability" />
     <div class="prose-shopify mt-12">
       <h2>Verify sender configuration</h2>
       <p>Google’s requirements for personal Gmail include SPF or DKIM for all senders, with SPF, DKIM and DMARC for senders above its bulk threshold. Bulk marketing and subscribed messages also need one-click unsubscribe and a visible body link. Consult the linked requirements for exact scope; these checks do not guarantee inbox placement.</p>

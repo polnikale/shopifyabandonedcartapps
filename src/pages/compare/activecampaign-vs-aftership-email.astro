@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Checkout flow configuration: compare event coverage, operator responsibilities and recovery cost with your own Shopify checkout.</p>
-<TldrBox picks={[{label:"ActiveCampaign",tool:a.name,reason:"An internal owner maintains email recovery and follow-up branches."},{label:"AfterShip Email",tool:b.name,reason:"Shopify email and SMS flows with value and recent-order filters."}]} />
+<TldrBox picks={[{label:"ActiveCampaign",tool:a.name,reason:"An internal owner maintains email recovery and follow-up branches."},{label:"AfterShip Email",tool:b.name,reason:"Shopify email and SMS flows with value and recent-order filters."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Recover an ordinary self-service basket in Sequenzy while a financing enquiry follows its assigned salesperson."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/activecampaign-vs-aftership-email" />
 <table class="data-table"><thead><tr><th>Decision</th><th>ActiveCampaign</th><th>AfterShip Email</th></tr></thead><tbody>
 <tr><td>Evaluation focus</td><td>Cart-triggered email and your team’s follow-up rules</td><td>Shopify email and SMS flows with value and recent-order filters.</td></tr>
 <tr><td>Demonstration</td><td>Checkout event, populated cart block and purchase exit</td><td>Checkout flow configuration and purchase suppression</td></tr>

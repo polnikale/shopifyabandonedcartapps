@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = description(site, 'use-cases/loyalty');
     <h1 class="hero-title mt-5">Coordinate loyalty rewards with cart recovery</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">A loyalty operator needs accurate reward balances and clear redemption rules, rather than another discount sequence.</p>
     <article class="prose-shopify card mt-12 max-w-4xl p-8">
+<SequenzyRecoveryFit route="use-cases/loyalty" />
       <h2>Choose the reward event</h2>
       <p>Separate earning points, receiving usable points, reaching a tier and approaching a real expiry date. Define which system owns the balance and program terms. A pending reward should not be described as spendable. Choose entry from a confirmed ledger change rather than a repeated order webhook.</p>
       <h2>Respect reversals and existing promises</h2>

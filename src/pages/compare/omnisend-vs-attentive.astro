@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Choose who owns acquisition, welcome offers and cross-channel recovery before choosing a sender.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Omnisend", "reason": "Coordinate email, SMS and push steps in a shared recovery workflow."}, {"label": "Evaluate", "tool": "Attentive", "reason": "Evaluate Shopify signup capture and SMS alongside its email offering."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Omnisend", "reason": "Coordinate email, SMS and push steps in a shared recovery workflow."}, {"label": "Evaluate", "tool": "Attentive", "reason": "Evaluate Shopify signup capture and SMS alongside its email offering."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy as the third email candidate when one signup offer must remain coherent across acquisition and recovery."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/omnisend-vs-attentive" />
 
 <h2>The first decision happens before abandonment</h2>
 <p>A shopper arriving from an Instagram ad sees your signup offer before either platform can recover a cart. Decide who owns that form, the promised incentive, channel permissions and the welcome sequence. Omnisend is a candidate for keeping recovery steps across email, SMS and push together. Attentive is a candidate when evaluating its signup collection and SMS program, with a separate decision on whether to adopt Attentive Email. Neither requires assuming SMS always deserves the first touch.</p>

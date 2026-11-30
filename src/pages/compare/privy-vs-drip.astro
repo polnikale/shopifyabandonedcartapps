@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -29,9 +30,10 @@ const faqs = [
       <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Choose around the work your team needs to improve: connecting signup offers to recovery, or building recovery branches from customer purchase history.</p>
       <div class="mt-10">
-        <TldrBox picks={[{ label: 'Capture and follow-up', tool: a.name, reason: 'Evaluate the signup offer and the journey it starts together.' }, { label: 'Purchase-history branches', tool: b.name, reason: 'Evaluate the Shopify data behind each intended recovery segment.' }]} />
+        <TldrBox picks={[{ label: 'Capture and follow-up', tool: a.name, reason: 'Evaluate the signup offer and the journey it starts together.' }, { label: 'Purchase-history branches', tool: b.name, reason: 'Evaluate the Shopify data behind each intended recovery segment.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Consider Sequenzy for customer-aware welcome and recovery email when a returning buyer submits the form again."}]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/privy-vs-drip" />
         <h2>Compare overlapping tools through a real decision</h2>
         <p>Privy presents popups, email, SMS and visual customer journeys. Drip documents Shopify customer and order data for segmentation and automation. Calling this basic capture versus advanced automation hides the overlap. Start with the workflow that currently consumes operating time: correcting an offer mismatch after signup, or maintaining different messages for first-time and repeat purchasers.</p>
         <p>A store running one welcome offer and a straightforward cart reminder should evaluate whether Privy can keep that promise coherent from form to message. A store with distinct purchase-history journeys should evaluate the fields and branches in Drip before moving them. The second requirement does not make the first store unsophisticated, and neither requirement proves a revenue winner.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">SMS ownership beside email: compare event coverage, operator responsibilities and recovery cost with your own Shopify checkout.</p>
-<TldrBox picks={[{label:"ActiveCampaign",tool:a.name,reason:"An internal owner maintains email recovery and follow-up branches."},{label:"Recart",tool:b.name,reason:"SMS marketing and list growth, with managed service options."}]} />
+<TldrBox picks={[{label:"ActiveCampaign",tool:a.name,reason:"An internal owner maintains email recovery and follow-up branches."},{label:"Recart",tool:b.name,reason:"SMS marketing and list growth, with managed service options."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Shortlist Sequenzy for email recovery and product education when the store wants to own those drafts internally."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/activecampaign-vs-recart" />
 <table class="data-table"><thead><tr><th>Decision</th><th>ActiveCampaign</th><th>Recart</th></tr></thead><tbody>
 <tr><td>Evaluation focus</td><td>Cart-triggered email and your team’s follow-up rules</td><td>SMS marketing and list growth, with managed service options.</td></tr>
 <tr><td>Demonstration</td><td>Checkout event, populated cart block and purchase exit</td><td>SMS ownership beside email and purchase suppression</td></tr>

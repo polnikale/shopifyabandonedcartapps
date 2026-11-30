@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -21,6 +22,7 @@ const faqs = [
       <h1 class="hero-title mt-6">Shopify Email vs Postscript for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Decide whether to keep recovery in Shopify or add a dedicated SMS operation. The practical question is who owns each reminder, its cancellation and the offer the shopper receives.</p>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/shopify-email-vs-postscript" />
         <h2>Establish what native recovery can already do</h2>
         <p>The route keeps the familiar Shopify Email name. Current <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create">Shopify Messaging documentation</a> lists browse, cart and checkout recovery with email, SMS and WhatsApp. Check availability in your store. Checkout recovery emails do not count toward the email allowance; checkout SMS and WhatsApp are charged. Default marketing subscription rules have an email-only checkout exception; do not extend that exception to text eligibility.</p>
         <p>Keep the native workflow when it reaches the intended audience and your team can maintain the content, exclusions and reporting there. Evaluate Postscript when you have an owner for an SMS program and a specific requirement the current setup cannot meet. Buying a second sender without assigning that ownership creates another queue to reconcile.</p>

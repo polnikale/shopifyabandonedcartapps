@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = description(site, 'use-cases/welcome-series');
     <h1 class="hero-title mt-5">Build a Shopify welcome series around the signup promise</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Help a new subscriber understand the store and take an appropriate first step, while keeping a returning customer out of a first-order pitch.</p>
     <article class="prose-shopify card mt-12 max-w-4xl p-8">
+<SequenzyRecoveryFit route="use-cases/welcome-series" />
       <h2>Start with what the subscriber requested</h2>
       <p>Record the signup source, channel permission and the specific promise shown on the form. A requested size guide, launch update and discount code need different opening messages. Deliver the promised resource before adding a store introduction. A checkout contact is not automatically a new marketing subscriber; have the operator establish channel eligibility.</p>
       <h2>Resolve customer identity before an offer</h2>

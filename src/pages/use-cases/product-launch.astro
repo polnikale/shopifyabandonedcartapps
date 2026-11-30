@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = description(site, 'use-cases/product-launch');
     <h1 class="hero-title mt-5">Coordinate Shopify product launches</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Launch operations connect a published product, eligible markets, stock allocation and the promises made to a waitlist.</p>
     <article class="prose-shopify card mt-12 max-w-4xl p-8">
+<SequenzyRecoveryFit route="use-cases/product-launch" />
       <h2>Define launch readiness</h2>
       <p>Write a release checklist for product visibility, purchasable variants, destination availability, pricing and support readiness. A scheduled message should not itself determine that the product is live. Name the person who can delay the announcement when merchandising is not ready.</p>
       <h2>Distinguish interest from allocation</h2>

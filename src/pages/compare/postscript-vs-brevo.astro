@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -36,6 +37,7 @@ const faqs = [
 <h1 class="hero-title mt-6">Postscript vs Brevo: prove the event-to-sender contract</h1>
 <p class="mt-7 text-xl">Decide whether Brevo owns recovery or works alongside a dedicated Postscript SMS program.</p>
 <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/postscript-vs-brevo" />
 <h2>Choose an event owner and a dispatch owner</h2>
 <p>This comparison is for a Shopify team considering Brevo recovery email, either as the sequence owner or alongside Postscript SMS. The decision turns on whether the installed store events produce the right basket and stop every participating queue. Do not infer recovery quality from a generic campaign price or a feature score.</p>
 <p><a href="https://help.brevo.com/hc/en-us/articles/360021501460-Which-Brevo-plugins-automatically-create-track-events">Brevo’s plugin event table</a> lists Shopify support for cart_updated, cart_deleted and order_completed. That establishes documented integration capability, not successful event delivery in your store. Record one cart identifier across an item addition, quantity change, deletion and completed order. Inspect the actual contact and basket fields in each event.</p>

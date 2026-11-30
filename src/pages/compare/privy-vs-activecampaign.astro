@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,9 +56,10 @@ const faqs = [
       <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Decide where subscriber capture ends and recovery automation begins. The practical choice depends on whether your store needs one ecommerce messaging workspace or a contact workflow that connects shopping with another follow-up process.</p>
       <div class="mt-10">
-        <TldrBox picks={[{ label: 'Storefront-led workflow', tool: a.name, reason: 'Evaluate capture, email and SMS together.' }, { label: 'Contact-led workflow', tool: b.name, reason: 'Evaluate Shopify data inside your wider automation process.' }]} />
+        <TldrBox picks={[{ label: 'Storefront-led workflow', tool: a.name, reason: 'Evaluate capture, email and SMS together.' }, { label: 'Contact-led workflow', tool: b.name, reason: 'Evaluate Shopify data inside your wider automation process.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Choose Sequenzy as a sending option when the merchant wants to maintain email flows without moving its capture or sales process."}]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/privy-vs-activecampaign" />
         <h2>Compare the work your team needs to own</h2>
         <p>Privy currently presents popups, email, SMS and visual customer journeys as a combined ecommerce offering. Treating it as only a popup tool or assuming its automation is always basic would miss that scope. ActiveCampaign documents a Shopify integration that supplies data for follow-up emails, segmentation and automation goals. The useful distinction is how your team will operate the journey, rather than a blanket advanced-versus-basic ranking.</p>
         <p>A team starting with anonymous storefront traffic should demonstrate how a capture offer becomes an eligible subscriber and then a relevant message. A team with established contact automations should demonstrate how shopping events interact with existing tasks, segments and exclusions. These are evaluation priorities, not claims that either supplier has delivered better results for a merchant.</p>

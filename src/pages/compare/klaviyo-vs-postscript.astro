@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Assign email and SMS ownership before paying for a second recovery system.</p>
-<TldrBox picks={[{label: 'Keep or improve', tool: a.name, reason: 'Price the required repair in the existing recovery workflow.'}, {label: 'Evaluate', tool: b.name, reason: "Coordinate the SMS branch and shared coupon handoff."}]} />
+<TldrBox picks={[{label: 'Keep or improve', tool: a.name, reason: 'Price the required repair in the existing recovery workflow.'}, {label: 'Evaluate', tool: b.name, reason: "Coordinate the SMS branch and shared coupon handoff."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy as an email candidate when reviewing whether a specialist SMS sender should remain alongside email."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/klaviyo-vs-postscript" />
 <h2>Choose an owner for each channel</h2>
 <p>A store with working Klaviyo email should first compare keeping recovery in that account with assigning SMS to Postscript. The additional system must earn its integration and operating cost. A store considering a complete move needs a separate email acceptance decision: Postscript now advertises Email, but its public pricing page links to an email waitlist. Confirm actual access and Shopify recovery functionality before scheduling an email cutover.</p>
 <h2>What the documented integration actually shares</h2>

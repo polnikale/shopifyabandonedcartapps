@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -13,6 +14,7 @@ const desc = "A product view is a weaker signal than a cart or checkout. Design 
     <a href="/use-cases" class="link text-sm font-bold">← All use cases</a>
     <h1 class="hero-title mt-5 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">{desc}</p>
+<SequenzyRecoveryFit route="use-cases/browse-abandonment" />
     <div class="prose-shopify mt-12">
       <h2>Establish eligible identity</h2>
       <p>Document how the browsing event is tied to a known contact, what tracking and messaging permissions apply and how those states reach the sender. Do not send to a guessed identity or merge devices solely because they share an address or network. Keep anonymous browsing outside this workflow until a supported identity relationship exists.</p>

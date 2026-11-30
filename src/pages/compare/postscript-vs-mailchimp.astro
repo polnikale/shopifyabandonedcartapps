@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,7 +56,7 @@ const faqs = [
       <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">For a Shopify team evaluating SMS alongside an existing Mailchimp email program, the decision is who owns each recovery message and how both systems receive purchase and suppression updates. The $334 and $486 carts below are hypothetical planning fixtures, not merchant results.</p>
       <div class="mt-10">
-        <TldrBox picks={[{ label: 'Evaluate SMS', tool: a.name, reason: 'Define the additional eligible audience and who owns the SMS queue.' }, { label: 'Retain email', tool: b.name, reason: 'Keep the working email baseline while measuring the cost and value of adding SMS.' }]} />
+        <TldrBox picks={[{ label: 'Evaluate SMS', tool: a.name, reason: 'Define the additional eligible audience and who owns the SMS queue.' }, { label: 'Retain email', tool: b.name, reason: 'Keep the working email baseline while measuring the cost and value of adding SMS.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy as a third email alternative when product and purchase context should replace a broad campaign-only follow-up."}]} />
       </div>
       <div class="mt-12 card overflow-x-auto">
         <table class="data-table">
@@ -69,6 +70,7 @@ const faqs = [
         </table>
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/postscript-vs-mailchimp" />
         <h2>Evaluate the email and SMS handoff</h2>
         <p>Start with a Mailchimp email subscriber who has no documented SMS marketing permission: a cart event must not silently enroll that person in an SMS recovery sequence. Then use a test profile with separate permission for each channel. Assign one queue owner per channel and a shared cart identifier; replay the same event and confirm it does not schedule another message. Verify current plan and integration support for these requirements before selecting either product.</p>
         <p>For the same test cart, simulate a purchase after email is queued but before SMS is dispatched. Check both queues against current purchase and suppression state at dispatch, including when a webhook arrives late. Record which system cancels which message and who handles a failed cancellation. Compare the cost of keeping the existing email setup and adding SMS with the cost of replacing it, using the same audience, message volume, implementation effort and support requirements.</p>

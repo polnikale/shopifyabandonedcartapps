@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Measure what an additional SMS branch earns alongside an existing Drip email program.</p>
-<TldrBox picks={[{"label": "Evaluate Drip", "tool": "Drip", "reason": "Prove the required cart workflow and account access."}, {"label": "Evaluate Postscript", "tool": "Postscript", "reason": "Compare the validated operating benefit with staying in the current setup."}]} />
+<TldrBox picks={[{"label": "Evaluate Drip", "tool": "Drip", "reason": "Prove the required cart workflow and account access."}, {"label": "Evaluate Postscript", "tool": "Postscript", "reason": "Compare the validated operating benefit with staying in the current setup."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy as the email baseline when the purchasing decision is whether SMS contributes enough additional value."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/drip-vs-postscript" />
 <h2>Evaluate the marginal SMS branch</h2>
 <p>For a store already sending Drip email, the useful question is whether Postscript adds profitable reach among SMS subscribers who still have an open checkout. This is a channel-budget decision before it is a replacement decision. Compare Drip email alone, an eligible Drip SMS branch and a Postscript SMS branch only where the offered accounts can support them. Do not assign both tools the same pending text.</p>
 <h2>Confirm the account scope first</h2>

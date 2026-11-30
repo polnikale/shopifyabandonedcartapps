@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Separate recovery marketing from delivery notifications.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Retain a working audience and store-connected recovery."}, {"label": "Evaluate", "tool": "AfterShip Email", "reason": "Assign marketing and notification responsibilities explicitly."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Retain a working audience and store-connected recovery."}, {"label": "Evaluate", "tool": "AfterShip Email", "reason": "Assign marketing and notification responsibilities explicitly."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Consider Sequenzy for Shopify marketing email when the team needs a clear separation from shipment and support communications."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/mailchimp-vs-aftership-email" />
 
 <h2>Choose a marketing owner before adding another AfterShip product</h2>
 <p>A store can use Mailchimp for newsletters and checkout reminders while AfterShip Tracking sends shipment updates. Buying tracking software does not by itself establish a new cart-recovery sender. Evaluate AfterShip Email when you want to move the marketing workflow itself and can maintain its eligibility rules, templates and exits. Keep Mailchimp when that workflow already works and shipment communication is the only missing job.</p>

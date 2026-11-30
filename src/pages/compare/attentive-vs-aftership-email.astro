@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 max-w-3xl text-xl leading-9">Compare two email and SMS recovery candidates through checkout eligibility, offer approval and queue control. AfterShip Email is a marketing product; owning AfterShip Tracking does not establish the same recovery setup.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Attentive", "reason": "Demonstrate cart-to-checkout journey priorities and triggered-email access."}, {"label": "Evaluate", "tool": "AfterShip Email", "reason": "Evaluate checkout-value and recent-order filters in the marketing flow itself."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Attentive", "reason": "Demonstrate cart-to-checkout journey priorities and triggered-email access."}, {"label": "Evaluate", "tool": "AfterShip Email", "reason": "Evaluate checkout-value and recent-order filters in the marketing flow itself."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy for marketing follow-up based on Shopify orders while shipping and returns messages keep their own service owner."}]} />
 <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/attentive-vs-aftership-email" />
 <table class="data-table"><thead><tr><th>Decision</th><th>{a.name}</th><th>{b.name}</th></tr></thead><tbody>
 <tr><td>Email scope</td><td>Cart and Shopify checkout abandonment email journeys.</td><td>Shopify checkout reminder flows with value and recent-order filters.</td></tr>
 <tr><td>SMS scope</td><td>Demonstrate eligibility and the SMS journey offered to your account.</td><td>Documented Shopify SMS recovery; verify plan and event limitations.</td></tr>

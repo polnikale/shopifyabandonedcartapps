@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Compare a Shopify account import with a managed SMS handoff beside email.</p>
-<TldrBox picks={[{label:'Evaluate Brevo',tool:a.name,reason:'Your team owns the linked account, permission reconciliation and email queue.'},{label:'Evaluate Recart',tool:b.name,reason:'You want managed SMS beside a confirmed email provider.'}]} />
+<TldrBox picks={[{label:'Evaluate Brevo',tool:a.name,reason:'Your team owns the linked account, permission reconciliation and email queue.'},{label:'Evaluate Recart',tool:b.name,reason:'You want managed SMS beside a confirmed email provider.'},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy for the email part of a recovery program whose SMS delivery or strategy has a separate owner."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/brevo-vs-recart" />
 <table class="data-table"><thead><tr><th>Decision</th><th>Brevo</th><th>Recart</th></tr></thead><tbody>
 <tr><td>Operating model</td><td>Confirm the Brevo PushOwl account and import configuration</td><td>Managed SMS with email partner handoff</td></tr>
 <tr><td>Acceptance check</td><td>Permission state survives import and resync</td><td>Merchant approvals and both queues see purchase exits</td></tr>

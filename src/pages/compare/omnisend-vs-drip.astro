@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Compare a combined cart-and-checkout email journey with separate stage workflows, then prove what happens when the basket changes.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Omnisend", "reason": "Keep separate cart and checkout stages with email, SMS and push available in the recovery workflow."}, {"label": "Evaluate", "tool": "Drip", "reason": "Use identified cart activity and checkout events in a configurable email recovery journey."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Omnisend", "reason": "Keep separate cart and checkout stages with email, SMS and push available in the recovery workflow."}, {"label": "Evaluate", "tool": "Drip", "reason": "Use identified cart activity and checkout events in a configurable email recovery journey."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy for an email journey where the operator needs to explain why cart activity becomes a checkout reminder."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/omnisend-vs-drip" />
 
 <h2>Choose the operating model before moving a working flow</h2>
 <p>Omnisend suits a merchant who wants cart and checkout recovery to be distinct stages and wants to evaluate channel steps in the same workflow. Drip deserves a closer look when the email team wants cart and checkout activity feeding a configurable recovery journey. The useful comparison is how each handles a shopper changing their mind, basket and purchase stage while a message waits. A generic automation score cannot answer that question.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -13,6 +14,7 @@ const desc = "A discount is a cost with a redemption policy, not a required fina
     <a href="/use-cases" class="link text-sm font-bold">← All use cases</a>
     <h1 class="hero-title mt-5 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">{desc}</p>
+<SequenzyRecoveryFit route="use-cases/discount-strategy" />
     <div class="prose-shopify mt-12">
       <h2>Define the economic boundary</h2>
       <p>Calculate contribution after the actual discount, product costs, payment fees, fulfillment, shipping subsidy and expected returns. A percentage discount reduces selling revenue; it is not merely that percentage of gross profit. Use the specific basket and destination instead of a reference average order value to authorize an incentive.</p>

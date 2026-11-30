@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Audit imported permission and transactional ownership before moving recovery.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Retain a working audience and store-connected recovery."}, {"label": "Evaluate", "tool": "Brevo", "reason": "Verify account mapping, permission precedence and live events."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Mailchimp", "reason": "Retain a working audience and store-connected recovery."}, {"label": "Evaluate", "tool": "Brevo", "reason": "Verify account mapping, permission precedence and live events."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Shortlist Sequenzy for a reconciled customer audience feeding cart and post-purchase email."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/mailchimp-vs-brevo" />
 
 <h2>Make migration a data decision before a pricing decision</h2>
 <p>Mailchimp is a reasonable starting point when an established audience and store-connected recovery already work. Evaluate Brevo when the team wants its marketing and transactional tooling and can name who will maintain the Shopify connection. A lower headline subscription is not sufficient if importing customers changes their permission state or an assumed receipt migration leaves a gap.</p>

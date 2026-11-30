@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
 <h1 class="hero-title mt-6">Postscript vs ActiveCampaign: reminder or sales-owned quote?</h1>
 <p class="mt-7 max-w-3xl text-xl leading-9">A stalled $725 basket may need a payment answer or a wholesale quote rather than a louder reminder. Choose who owns that next step before choosing the sending channel.</p>
-<TldrBox picks={[{"label": "SMS recovery", "tool": "Postscript", "reason": "Evaluate subscriber SMS flows when the shopper can complete the order without a sales quote."}, {"label": "Sales handoff", "tool": "ActiveCampaign", "reason": "Evaluate cart email plus a separately configured deal owner and follow-up task."}]} />
+<TldrBox picks={[{"label": "SMS recovery", "tool": "Postscript", "reason": "Evaluate subscriber SMS flows when the shopper can complete the order without a sales quote."}, {"label": "Sales handoff", "tool": "ActiveCampaign", "reason": "Evaluate cart email plus a separately configured deal owner and follow-up task."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy for the self-service email path while a considered purchase may need a human quote."}]} />
 <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/postscript-vs-activecampaign" />
 <h2>Separate an answerable question from a quote</h2>
 <p>For the proposed $725 basket, a financing widget opened is only a clue. Ask whether the shopper needs payment information, a corrected bundle price or a negotiated wholesale order. Do not imply financing approval or promise terms that a sales owner has not approved. A below-MOQ basket should reach a named person who can explain quantities and quote validity. Keep the $163 self-service basket on a simpler recovery path unless the shopper actually requests help.</p>
 <h2>ActiveCampaign: connect checkout evidence to an accountable owner</h2>

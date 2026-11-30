@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = description(site, 'use-cases/post-purchase');
     <h1 class="hero-title mt-5">Plan Shopify post-purchase education</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Help a buyer use the product and understand delivery before asking for another purchase.</p>
     <article class="prose-shopify card mt-12 max-w-4xl p-8">
+<SequenzyRecoveryFit route="use-cases/post-purchase" />
       <h2>Use the right milestone</h2>
       <p>Order acceptance, payment, fulfillment and delivery answer different questions. Build separate messages for those states and assign an owner to operational notices so a marketing flow does not duplicate the receipt. If delivery is unavailable, use cautious copy about the order status rather than claiming the parcel arrived.</p>
       <h2>Match education to the purchased item</h2>

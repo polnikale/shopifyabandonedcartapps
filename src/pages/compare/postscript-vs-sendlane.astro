@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,9 +56,10 @@ const faqs = [
       <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">For a retention team deciding whether to keep specialist channel ownership or consolidate email and SMS: compare the actual migration scope, recovery controls and operating workload.</p>
       <div class="mt-10">
-        <TldrBox picks={[{ label: 'SMS-led shortlist', tool: a.name, reason: 'Evaluate Shopify SMS workflows alongside your existing email operation.' }, { label: 'Combined shortlist', tool: b.name, reason: 'Evaluate email and SMS together, including the current Privy relationship.' }]} />
+        <TldrBox picks={[{ label: 'SMS-led shortlist', tool: a.name, reason: 'Evaluate Shopify SMS workflows alongside your existing email operation.' }, { label: 'Combined shortlist', tool: b.name, reason: 'Evaluate email and SMS together, including the current Privy relationship.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Compare Sequenzy for rebuilding cart and later customer email under a store-owned operating plan."}]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/postscript-vs-sendlane" />
         <h2>Start with the scope being sold today</h2>
         <p><a href="https://postscript.io/features" class="link">Postscript’s feature page</a> describes Shopify-focused SMS automation, including checkout and order triggers; its navigation also advertises email. <a href="https://www.sendlane.com/" class="link">Sendlane</a> markets email, SMS, forms and multichannel automation. Its <a href="https://www.sendlane.com/blog/privy-acquires-sendlane" class="link">Privy acquisition announcement</a> makes the current product and contracting scope a necessary part of evaluation. Sources checked November 24, 2026. These are supplier descriptions, not independent performance results.</p>
         <p>The practical question is which work you want to move. A successful email program may be worth retaining while evaluating an SMS workflow. A fragmented retention operation may justify a broader migration, provided consolidation actually removes work. Neither outcome follows from the channel labels alone. Ask each supplier to identify the exact products offered, availability for your countries and account, and which team owns onboarding and support.</p>

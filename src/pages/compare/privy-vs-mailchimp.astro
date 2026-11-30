@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -47,9 +48,10 @@ const faqs = [
       <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Decide whether to bring capture and follow-up into Privy or preserve a working Mailchimp audience while connecting Shopify recovery. The cost of rebuilding that audience matters alongside the signup experience.</p>
       <div class="mt-10">
-        <TldrBox picks={[{ label: 'Capture-led evaluation', tool: a.name, reason: 'Demonstrate the signup offer and the messages that follow it.' }, { label: 'Existing audience evaluation', tool: b.name, reason: 'Demonstrate Shopify recovery in the audience your team already operates.' }]} />
+        <TldrBox picks={[{ label: 'Capture-led evaluation', tool: a.name, reason: 'Demonstrate the signup offer and the messages that follow it.' }, { label: 'Existing audience evaluation', tool: b.name, reason: 'Demonstrate Shopify recovery in the audience your team already operates.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy for an email journey after reconciling the existing audience with Shopify customer identities."}]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/privy-vs-mailchimp" />
         <h2>Start with the audience you actually have</h2>
         <p>A store with a functioning Mailchimp newsletter, established segments and approved templates faces a different decision from a store starting email marketing. Moving the first store requires rebuilding operating knowledge as well as installing an app. For the second, demonstrating a signup offer and its follow-up in one workspace may be the more useful evaluation.</p>
         <p>Privy's published scope includes popups, email, SMS and visual automation. Mailchimp documents a Shopify connection to a selected audience and synchronization of customer and order data. These overlapping capabilities do not justify labeling either product universally basic or declaring a revenue winner.</p>

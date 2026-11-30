@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Compare checkout context, cart tracking and the work included in a platform change.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Drip", "reason": "Validate the existing event and recovery workflow."}, {"label": "Evaluate", "tool": "Sendlane", "reason": "Compare the demonstrated benefit with the complete cost of change."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Drip", "reason": "Validate the existing event and recovery workflow."}, {"label": "Evaluate", "tool": "Sendlane", "reason": "Compare the demonstrated benefit with the complete cost of change."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Use Sequenzy for a fresh email implementation when a continuity review shows that the old account's operating model no longer fits."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/drip-vs-sendlane" />
 <h2>Which decision comes first?</h2>
 <p>Keep Drip if the current recovery workflow is reliable and the proposed replacement does not repay migration work. Evaluate Sendlane/Privy when the offered account and support scope solve a demonstrated operating problem. Neither a higher contact count nor a new editor establishes better recovery.</p>
 <h2>Confirm the Sendlane destination</h2>

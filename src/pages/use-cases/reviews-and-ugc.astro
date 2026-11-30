@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = description(site, 'use-cases/reviews-and-ugc');
     <h1 class="hero-title mt-5">Use reviews and customer content responsibly</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Separate asking for an honest review from obtaining permission to reuse a photograph or quotation in recovery messages.</p>
     <article class="prose-shopify card mt-12 max-w-4xl p-8">
+<SequenzyRecoveryFit route="use-cases/reviews-and-ugc" />
       <h2>Ask after a relevant experience</h2>
       <p>Choose a request point appropriate to delivery and meaningful product use, with a fallback when those milestones are unknown. Avoid repeated asks for the same order from different tools. Customers with a problem need a support route, but dissatisfaction should not be used to filter who is allowed to leave an honest review.</p>
       <h2>Track permission separately</h2>

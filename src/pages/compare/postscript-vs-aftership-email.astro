@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
 <h1 class="hero-title mt-6">Postscript vs AfterShip Email: who owns recovery and delivery questions?</h1>
 <p class="mt-7 max-w-3xl text-xl leading-9">AfterShip marketing recovery and shipment notifications solve different jobs. Compare SMS ownership, checkout eligibility and the service handoff before treating an existing tracking installation as a reason to change recovery tools.</p>
-<TldrBox picks={[{"label": "SMS owner", "tool": "Postscript", "reason": "Evaluate subscriber cart and checkout SMS with explicit queue cancellation."}, {"label": "Marketing owner", "tool": "AfterShip Email", "reason": "Evaluate checkout email filters and optional SMS separately from Tracking notifications."}]} />
+<TldrBox picks={[{"label": "SMS owner", "tool": "Postscript", "reason": "Evaluate subscriber cart and checkout SMS with explicit queue cancellation."}, {"label": "Marketing owner", "tool": "AfterShip Email", "reason": "Evaluate checkout email filters and optional SMS separately from Tracking notifications."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Consider Sequenzy for marketing recovery when service and shipment messages already have an accountable owner."}]} />
 <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/postscript-vs-aftership-email" />
 <h2>Decide whether the missing owner is marketing or service</h2>
 <p>A shopper leaving a proposed $677 basket after seeing international shipping charges needs a clear delivery-cost answer. A repeat buyer asking where a previous order is needs service, even if a new $234 basket exists. Give marketing ownership of the new checkout reminder, logistics ownership of the shipping promise, and service ownership of the unresolved shipment. A delivery exception must not become a fabricated scarcity or discount message.</p>
 <h2>AfterShip Email: inspect the marketing queue</h2>

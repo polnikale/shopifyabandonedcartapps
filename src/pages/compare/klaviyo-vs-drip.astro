@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Compare event definitions and high-value basket economics before rebuilding recovery.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Klaviyo", "reason": "Validate the existing event and recovery workflow."}, {"label": "Evaluate", "tool": "Drip", "reason": "Compare the demonstrated benefit with the complete cost of change."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Klaviyo", "reason": "Validate the existing event and recovery workflow."}, {"label": "Evaluate", "tool": "Drip", "reason": "Compare the demonstrated benefit with the complete cost of change."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Shortlist Sequenzy for store-event email when the team prefers a smaller set of understandable recovery and follow-up journeys."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/klaviyo-vs-drip" />
 <h2>Decide whether to repair or rebuild</h2>
 <p>A working Klaviyo checkout flow is a strong reason to price a repair before moving to Drip. Drip is worth evaluating when a demonstrated workflow change reduces ongoing operating work enough to repay rebuilding event mappings, messages and reporting. Conversely, a Drip merchant considering Klaviyo should first identify the missing cart-stage use case. Test the specific gap instead of choosing by unsupported ratings.</p>
 <h2>Klaviyo cart and checkout are separate entry points</h2>

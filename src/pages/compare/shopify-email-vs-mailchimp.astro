@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,7 +25,7 @@ const faqs = [
       <h1 class="hero-title mt-6">Shopify Email vs Mailchimp for cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Should recovery stay in Shopify, or join an existing Mailchimp audience? Compare native coverage with the work of keeping store data, permission records and automation steps aligned.</p>
       <div class="mt-10">
-        <TldrBox picks={[{ label: 'Native baseline', tool: 'Shopify Messaging', reason: 'Evaluate available cart and checkout automations inside Shopify.' }, { label: 'Existing audience', tool: 'Mailchimp', reason: 'Consider when store-connected recovery belongs in your established campaign operation.' }]} />
+        <TldrBox picks={[{ label: 'Native baseline', tool: 'Shopify Messaging', reason: 'Evaluate available cart and checkout automations inside Shopify.' }, { label: 'Existing audience', tool: 'Mailchimp', reason: 'Consider when store-connected recovery belongs in your established campaign operation.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy for store-context email when audience synchronization is the obstacle to useful recovery."}]} />
       </div>
       <div class="mt-12 card overflow-x-auto">
         <table class="data-table">
@@ -38,6 +39,7 @@ const faqs = [
         </table>
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/shopify-email-vs-mailchimp" />
         <h2>Compare with today's native baseline</h2>
         <p>This route retains the Shopify Email name; current recovery documentation uses Shopify Messaging. Shopify offers browse, cart and checkout automations with email, SMS and WhatsApp channels, subject to availability and eligibility. Checkout recovery email is excluded from the email send allowance; checkout SMS and WhatsApp are charged. The <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create">native automation guide</a> is a better starting point than calling Shopify automation “minimal.”</p>
         <p>Keep recovery native if its actual workflow meets your needs and the Shopify team owns the content and reporting. If shipping charges or a payment failure cause abandonment, address that friction before adding a reminder. Mailchimp earns consideration when the people running an established audience and campaign calendar also need to own store-connected recovery.</p>

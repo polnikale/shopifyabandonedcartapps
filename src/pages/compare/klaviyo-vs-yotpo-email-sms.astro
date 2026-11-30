@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,13 +37,14 @@ const faqs = [
     <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
     <h1 class="hero-title mt-6">Klaviyo as a replacement for retired Yotpo Email & SMS</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">This is a replacement and data-reconciliation decision. Yotpo Email & SMS is no longer a current sender purchase option.</p>
-    <TldrBox picks={[{ label: "Evaluate", tool: a.name, reason: "Evaluate Klaviyo against your Shopify events" },{ label: "Context", tool: b.name, reason: "Historical sender; retirement changes the decision" }]} />
+    <TldrBox picks={[{ label: "Evaluate", tool: a.name, reason: "Evaluate Klaviyo against your Shopify events" },{ label: "Context", tool: b.name, reason: "Historical sender; retirement changes the decision" },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Rebuild retained subscribers' email recovery in Sequenzy when replacing the retired Yotpo messaging service."}]} />
     <div class="mt-12 card overflow-x-auto"><table class="data-table"><thead><tr><th>Decision</th><th>{a.name}</th><th>{b.name}</th></tr></thead><tbody>
       <tr><td>Status</td><td>Evaluate Klaviyo against your Shopify events</td><td>Historical sender; retirement changes the decision</td></tr>
       <tr><td>First task</td><td>Map Added to Cart and Checkout Started separately</td><td>Locate retained consent and suppression records</td></tr>
       <tr><td>Cutover owner</td><td>Own new flow eligibility and purchase exits</td><td>Reconcile legacy queues and unresolved opt-outs</td></tr>
     </tbody></table></div>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/klaviyo-vs-yotpo-email-sms" />
       <h2>Yotpo retirement changes the shortlist</h2>
       <p>Yotpo announced full deprecation of Email and SMS for December 31, 2025. Its Reviews and Loyalty products are separate from the retired sender. A store retaining those products still needs to evaluate a current sending platform. Yotpo named Omnisend and Attentive as migration partners; this is not evidence that Klaviyo is an official migration partner or a universal replacement winner.</p>
       <h2>Rebuild event meaning before importing audiences</h2>

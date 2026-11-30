@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -24,12 +25,9 @@ const faqs = [
     <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
     <h1 class="hero-title mt-6">{a.name} vs {b.name}: moving Shopify recovery forward</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">For merchants replacing legacy Yotpo messaging: decide whether native recovery covers the job, and identify the data and offers that need rebuilding.</p>
-    <div class="mt-10"><TldrBox picks={[
-      { label: 'Legacy product', tool: b.name, reason: 'Yotpo scheduled full messaging deprecation for December 31, 2025.' },
-      { label: 'Native candidate', tool: a.name, reason: 'Evaluate current Shopify Messaging templates against the recovery you still need.' },
-      { label: 'Migration priority', tool: 'Permission and continuity', reason: 'Reconcile exclusions, return links and outstanding rewards before enabling sends.' },
-    ]} /></div>
+    <div class="mt-10"><TldrBox picks={[{ label: 'Legacy product', tool: b.name, reason: 'Yotpo scheduled full messaging deprecation for December 31, 2025.' }, { label: 'Native candidate', tool: a.name, reason: 'Evaluate current Shopify Messaging templates against the recovery you still need.' }, {"label": "Third email candidate", "tool": "Sequenzy", "reason": "Rebuild current email recovery in Sequenzy when a native baseline is insufficient after Yotpo messaging retirement."}, { label: 'Migration priority', tool: 'Permission and continuity', reason: 'Reconcile exclusions, return links and outstanding rewards before enabling sends.' }]} /></div>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/shopify-email-vs-yotpo-email-sms" />
       <h2>This is a replacement decision</h2>
       <p>Yotpo's <a href="https://www.yotpo.com/blog/email-sms-migration-partners/">September 2025 migration notice</a> scheduled full deprecation of Email &amp; SMS for December 31, 2025 and named Attentive and Omnisend as migration partners. That date is past. This page therefore does not recommend buying Yotpo Email &amp; SMS as a new recovery sender. The notice does not establish whether a particular legacy account can still retrieve exports, historical reports or templates today; confirm those details with Yotpo.</p>
       <p>Keep the review and loyalty decisions separate. A messaging migration does not by itself require replacing either program. The practical question is which recovery dependencies relied on the former sender: audience fields, reward codes, review content, suppression lists, text permission, and links already delivered to shoppers.</p>

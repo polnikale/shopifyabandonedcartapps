@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -14,6 +15,7 @@ const desc = 'Start with the operating problem, then decide whether software nee
 <h1 class="hero-title mt-6">Cart recovery decision guides</h1>
 <p class="mt-7 max-w-3xl text-xl leading-9">Start with the operating problem, then decide whether software needs to change.</p>
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="guides/index" />
 <h2>Choose a reading path</h2>
 <p>For a first workflow, use the <a class="link" href="/use-cases/abandoned-cart">abandoned-cart implementation guide</a>. For a category-specific constraint, open <a class="link" href="/for">store types</a>. For a replacement decision, use <a class="link" href="/compare">comparisons</a>. This hub organizes questions; it does not report merchant tests or certify every linked page.</p>
 <h2>Timing and channel mix</h2>

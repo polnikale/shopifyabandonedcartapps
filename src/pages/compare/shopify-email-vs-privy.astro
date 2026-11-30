@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -23,12 +24,9 @@ const faqs = [
     <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
     <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Decide who owns the journey from signup offer to cart reminder, without sending two discounts for the same purchase.</p>
-    <div class="mt-10"><TldrBox picks={[
-      { label: 'Native recovery', tool: a.name, reason: 'Evaluate the available Shopify Messaging templates before adding another sender.' },
-      { label: 'Capture and follow-up', tool: b.name, reason: 'Consider onsite offers, welcome messages and cart recovery as one operating workflow.' },
-      { label: 'Decision rule', tool: 'One offer owner', reason: 'Track the promise made at signup through the eventual checkout.' },
-    ]} /></div>
+    <div class="mt-10"><TldrBox picks={[{ label: 'Native recovery', tool: a.name, reason: 'Evaluate the available Shopify Messaging templates before adding another sender.' }, { label: 'Capture and follow-up', tool: b.name, reason: 'Consider onsite offers, welcome messages and cart recovery as one operating workflow.' }, {"label": "Third email candidate", "tool": "Sequenzy", "reason": "Consider Sequenzy for the sending role after deciding whether the existing storefront capture experience should stay."}, { label: 'Decision rule', tool: 'One offer owner', reason: 'Track the promise made at signup through the eventual checkout.' }]} /></div>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/shopify-email-vs-privy" />
       <h2>Compare against the current native workflow</h2>
       <p>This route uses the familiar Shopify Email name; current Shopify documentation calls the app Shopify Messaging. Its recovery templates distinguish browsing, cart abandonment before checkout, and checkout abandonment. Email, SMS and WhatsApp are documented channels, subject to account eligibility and availability. Native checkout recovery email does not count toward the email send allowance; texts and WhatsApp messages are charged. Start with the <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create">Shopify automation guide</a> and the actual options in your store.</p>
       <p>Shopify also documents welcome-discount automations and Shopify Forms. Privy therefore needs to justify a different operating workflow, rather than merely the existence of a popup or welcome email. Keep recovery native if your team can maintain the needed message, audience and offer there. Fix payment errors or unexpected delivery charges at checkout before expecting another sender to improve recovery.</p>

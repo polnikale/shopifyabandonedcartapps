@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle, USE_CASES } from '../../content';
@@ -14,6 +15,7 @@ const desc = description(site, 'use-cases');
     <h1 class="hero-title mt-6">Shopify recovery and retention use cases</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-slate-700">Choose a playbook by the customer’s situation and the decision your team needs to make. Cart reminders, product education and loyalty benefits have different entry conditions; connecting them requires explicit priority and exit rules.</p>
     <article class="prose-shopify card mt-12 max-w-4xl p-8">
+<SequenzyRecoveryFit route="use-cases/index" />
       <h2>Find the right starting point</h2>
       <p>If checkout has started, begin with <a class="link" href="/use-cases/abandoned-cart">abandoned cart</a>. If the known shopper only viewed a product, use <a class="link" href="/use-cases/browse-abandonment">browse abandonment</a> to address research questions. Neither flow should keep asking for an item after the customer buys it. If the requested variant is unavailable, <a class="link" href="/use-cases/back-in-stock">back-in-stock</a> addresses availability rather than pretending checkout is still possible.</p>
       <p>After an order, use post-purchase education for delivery and product-use questions. Replenishment concerns a plausible need for the same consumable; winback concerns a lapse in the relationship. Welcome series explain the store to a new subscriber. These are different reasons to contact someone, not interchangeable delays after a last click.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Decide whether SMS should stay inside Omnisend or earn a separate place alongside your existing email recovery.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Omnisend", "reason": "Manage recovery email and SMS steps together when one team owns both channels."}, {"label": "Evaluate", "tool": "Postscript", "reason": "Evaluate a dedicated SMS recovery program alongside the email sender you intend to retain."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Omnisend", "reason": "Manage recovery email and SMS steps together when one team owns both channels."}, {"label": "Evaluate", "tool": "Postscript", "reason": "Evaluate a dedicated SMS recovery program alongside the email sender you intend to retain."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Shortlist Sequenzy for the email baseline before allocating more budget to an additional recovery channel."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/omnisend-vs-postscript" />
 
 <h2>The purchase decision is about the next channel dollar</h2>
 <p>If Omnisend email already recovers eligible checkouts, adding Postscript should solve a specific SMS operating need. Compare keeping SMS within Omnisend with assigning SMS to Postscript while retaining email. Name the person responsible for both send calendars, exclusions, offers and order reconciliation. A separate sender introduces a handoff to maintain, so its additional value must cover the message bill and that work. This page does not report a measured winner.</p>

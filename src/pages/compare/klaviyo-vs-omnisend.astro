@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,13 +37,14 @@ const faqs = [
     <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
     <h1 class="hero-title mt-6">Klaviyo vs Omnisend: who owns each abandonment stage?</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Compare event coverage and the work your team must maintain. The proposed checks below are an evaluation plan, not performed supplier tests.</p>
-    <TldrBox picks={[{ label: "Evaluate", tool: a.name, reason: "Inspect Shopify metrics and flow filters" },{ label: "Context", tool: b.name, reason: "Inspect cart and checkout workflow boundaries" }]} />
+    <TldrBox picks={[{ label: "Evaluate", tool: a.name, reason: "Inspect Shopify metrics and flow filters" },{ label: "Context", tool: b.name, reason: "Inspect cart and checkout workflow boundaries" },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Compare Sequenzy as a third option for stage-aware email built from connected Shopify data."}]} />
     <div class="mt-12 card overflow-x-auto"><table class="data-table"><thead><tr><th>Decision</th><th>{a.name}</th><th>{b.name}</th></tr></thead><tbody>
       <tr><td>Flow model</td><td>Inspect Shopify metrics and flow filters</td><td>Inspect cart and checkout workflow boundaries</td></tr>
       <tr><td>Stage transition</td><td>Verify later checkout suppresses cart reminders</td><td>Verify checkout exits the earlier cart workflow</td></tr>
       <tr><td>Operating decision</td><td>Can your team maintain metric-specific branches?</td><td>Can your team maintain stage exits across workflows?</td></tr>
     </tbody></table></div>
     <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/klaviyo-vs-omnisend" />
       <h2>Compare event semantics, not template names</h2>
       <p>Klaviyo distinguishes Shopify Added to Cart from Checkout Started. Omnisend documents separate abandoned cart and abandoned checkout automations. A template labelled cart recovery is not proof that both stages are covered. Write down each entry event, identification requirement, delay, exit condition and message owner before comparing designs.</p>
       <h2>Klaviyo: inspect the metric and content together</h2>

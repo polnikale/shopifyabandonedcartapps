@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 max-w-3xl text-xl leading-9">Evaluate Attentive email and SMS journeys against ActiveCampaign checkout email and your sales workflow. The useful distinction is event coverage and who owns the next action, rather than an SMS-only versus email-only split.</p>
-<TldrBox picks={[{"label": "Evaluate", "tool": "Attentive", "reason": "Evaluate Shopify email journeys and your required SMS path with actual account access."}, {"label": "Evaluate", "tool": "ActiveCampaign", "reason": "Demonstrate checkout email plus your proposed sales approval and follow-up process."}]} />
+<TldrBox picks={[{"label": "Evaluate", "tool": "Attentive", "reason": "Evaluate Shopify email journeys and your required SMS path with actual account access."}, {"label": "Evaluate", "tool": "ActiveCampaign", "reason": "Demonstrate checkout email plus your proposed sales approval and follow-up process."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Add Sequenzy as the third email candidate for a high-consideration basket with a separate financing conversation."}]} />
 <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/attentive-vs-activecampaign" />
 <table class="data-table"><thead><tr><th>Decision</th><th>{a.name}</th><th>{b.name}</th></tr></thead><tbody>
 <tr><td>Email recovery</td><td>Documents cart and Shopify checkout abandonment email journeys.</td><td>Documents an abandonment trigger and email cart content block.</td></tr>
 <tr><td>Human handoff</td><td>Specify when a journey pauses for a customer conversation.</td><td>Demonstrate the task or workflow used for sales follow-up.</td></tr>

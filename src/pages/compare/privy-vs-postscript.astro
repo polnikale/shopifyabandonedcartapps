@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -46,8 +47,9 @@ const faqs = [
       <a href="/compare" class="link text-sm font-bold">← Comparisons</a>
       <h1 class="hero-title mt-6">Privy vs Postscript for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9">Choose who captures the subscriber, who owns SMS, and how a signup promise survives the handoff to cart recovery.</p>
-      <TldrBox picks={[{ label: 'Capture decision', tool: a.name, reason: 'Evaluate the onsite signup experience and destination sync.' }, { label: 'SMS decision', tool: b.name, reason: 'Evaluate the receiving SMS workflow and its relationship to existing email.' }]} />
+      <TldrBox picks={[{ label: 'Capture decision', tool: a.name, reason: 'Evaluate the onsite signup experience and destination sync.' }, { label: 'SMS decision', tool: b.name, reason: 'Evaluate the receiving SMS workflow and its relationship to existing email.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Evaluate Sequenzy as the third candidate for email after capture, with any specialist SMS workflow retaining its own consent owner."}]} />
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/privy-vs-postscript" />
         <h2>Start with the existing stack</h2>
         <p>A store already using Postscript may need a better signup experience rather than a replacement sender. A store using Privy for capture may instead be deciding where new phone subscribers should go. These are different purchases: improving a form does not by itself improve cart recovery, and moving a sender does not repair a confusing signup offer.</p>
         <p>Privy describes its <a href="https://www.privy.com/integrations/postscript">Postscript integration</a> as a way to collect phone numbers through Privy displays and sync subscribers to Postscript. Its setup outline includes connecting the account, updating a display, adding a sync rule and confirming the destination. This supports evaluating a split capture/sending setup. It does not establish that the two tools coordinate recovery messages.</p>

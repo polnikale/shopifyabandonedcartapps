@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Platform versus service ownership: compare event coverage, operator responsibilities and recovery cost with your own Shopify checkout.</p>
-<TldrBox picks={[{label:"ActiveCampaign",tool:a.name,reason:"An internal owner maintains email recovery and follow-up branches."},{label:"Rejoiner",tool:b.name,reason:"Email platform with optional strategy and creative services."}]} />
+<TldrBox picks={[{label:"ActiveCampaign",tool:a.name,reason:"An internal owner maintains email recovery and follow-up branches."},{label:"Rejoiner",tool:b.name,reason:"Email platform with optional strategy and creative services."},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Choose Sequenzy as a software candidate when the merchant can own cart-email copy, review and maintenance."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/activecampaign-vs-rejoiner" />
 <table class="data-table"><thead><tr><th>Decision</th><th>ActiveCampaign</th><th>Rejoiner</th></tr></thead><tbody>
 <tr><td>Evaluation focus</td><td>Cart-triggered email and your team’s follow-up rules</td><td>Email platform with optional strategy and creative services.</td></tr>
 <tr><td>Demonstration</td><td>Checkout event, populated cart block and purchase exit</td><td>Platform versus service ownership and purchase suppression</td></tr>

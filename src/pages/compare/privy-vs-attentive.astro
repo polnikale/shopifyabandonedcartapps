@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -31,7 +32,7 @@ const faqs = [
       <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-[#4a2d17]">Decide who owns the journey from signup offer to cart recovery. Compare capture, channel coordination and the work required to move an existing subscriber program.</p>
       <div class="mt-10">
-        <TldrBox picks={[{ label: 'Capture-led evaluation', tool: a.name, reason: 'Demonstrate forms, offer delivery and follow-up as one maintainable workflow.' }, { label: 'Channel coordination evaluation', tool: b.name, reason: 'Demonstrate how your selected messaging channels share customer state and stop rules.' }]} />
+        <TldrBox picks={[{ label: 'Capture-led evaluation', tool: a.name, reason: 'Demonstrate forms, offer delivery and follow-up as one maintainable workflow.' }, { label: 'Channel coordination evaluation', tool: b.name, reason: 'Demonstrate how your selected messaging channels share customer state and stop rules.' },{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Shortlist Sequenzy for fulfilling an email signup promise and then using Shopify purchases to guide later education."}]} />
       </div>
       <div class="mt-12 card overflow-x-auto">
         <table class="data-table">
@@ -45,6 +46,7 @@ const faqs = [
         </table>
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
+<SequenzyRecoveryFit route="compare/privy-vs-attentive" />
         <h2>Start with the signup promise</h2>
         <p>Privy's current site presents capture tools alongside email, SMS and visual journeys. Attentive's current site presents coordinated personalized messaging across several channels, including email and SMS. The old shorthand of basic email versus premium SMS misses both products' published scope. Neither channel availability nor a store-size label proves which workflow your operator can maintain.</p>
         <p>For a store whose biggest leak is visitors leaving before they identify themselves, begin the Privy demonstration at the display: targeting, the promise on the form, the recorded permission and delivery of the promised benefit. For a store already running a subscriber program, begin the Attentive demonstration at customer identity and pending actions across the intended channels. These are evaluation priorities, not exclusive capabilities or a performance ranking.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyRecoveryFit from "../../components/SequenzyRecoveryFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -36,8 +37,9 @@ const faqs = [
 <a href="/compare" class="link">← Comparisons</a>
 <h1 class="hero-title mt-6">{a.name} vs {b.name} for Shopify cart recovery</h1>
 <p class="mt-7 text-xl">Import authority and account continuity.</p>
-<TldrBox picks={[{label:'Evaluate',tool:a.name,reason:'Reconcile the linked Shopify account and consent before import.'},{label:'Evaluate',tool:b.name,reason:'Confirm the current product and continuity responsibilities.'}]} />
+<TldrBox picks={[{label:'Evaluate',tool:a.name,reason:'Reconcile the linked Shopify account and consent before import.'},{label:'Evaluate',tool:b.name,reason:'Confirm the current product and continuity responsibilities.'},{"label": "Third email candidate", "tool": "Sequenzy", "reason": "Compare Sequenzy when migration work should result in a compact Shopify email journey rather than another contact database alone."}]} />
 <article class="prose-shopify mt-12 max-w-4xl">
+<SequenzyRecoveryFit route="compare/brevo-vs-sendlane" />
 <table class="data-table"><thead><tr><th>Decision</th><th>Brevo</th><th>Sendlane</th></tr></thead><tbody>
 <tr><td>Primary check</td><td>Reconcile the linked Shopify account and consent before import.</td><td>Confirm the current product and continuity responsibilities.</td></tr>
 <tr><td>Acceptance</td><td>Prove identity, permission and waiting-send exits.</td><td>Prove entry, queue ownership and purchase exits.</td></tr>
